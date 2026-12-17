@@ -1,0 +1,373 @@
+{
+  "manifest": {
+    "run_id": "mock_v2_20261217T153421Z",
+    "dataset_version": "1.0.0",
+    "dataset_hash": "6c6417ecb0e6e8101676e4ee18bb62998377c787e54d537882242895c2378f0f",
+    "prompt_version": "v2",
+    "model_name": "mock-simulated-v2",
+    "rubric_version": "lead_scoring_v1",
+    "evaluation_mode": "mock",
+    "started_at": "2026-12-17T15:34:21.356733Z",
+    "completed_at": "2026-12-17T15:34:26.650873Z",
+    "total_cases": 38,
+    "successful_cases": 38,
+    "failed_cases": 0,
+    "isolated_db_path": "D:\\LeadFlowAI\\evaluation\\reports\\v2\\eval_v2.db"
+  },
+  "classification": {
+    "evaluated_count": 36,
+    "overall_accuracy": 1.0,
+    "hot_precision": 1.0,
+    "hot_recall": 1.0,
+    "hot_f1": 1.0,
+    "warm_precision": 1.0,
+    "warm_recall": 1.0,
+    "warm_f1": 1.0,
+    "cold_precision": 1.0,
+    "cold_recall": 1.0,
+    "cold_f1": 1.0,
+    "macro_f1": 1.0,
+    "weighted_f1": 1.0,
+    "hot_classified_as_warm": [],
+    "hot_classified_as_cold": [],
+    "confusion_matrix": [
+      [
+        11,
+        0,
+        0
+      ],
+      [
+        0,
+        12,
+        0
+      ],
+      [
+        0,
+        0,
+        13
+      ]
+    ],
+    "labels": [
+      "hot",
+      "warm",
+      "cold"
+    ],
+    "sklearn_report": {
+      "hot": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 11.0
+      },
+      "warm": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 12.0
+      },
+      "cold": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 13.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 36.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 36.0
+      }
+    },
+    "event_level": {
+      "evaluated_count": 36,
+      "overall_accuracy": 1.0,
+      "hot_precision": 1.0,
+      "hot_recall": 1.0,
+      "hot_f1": 1.0,
+      "warm_precision": 1.0,
+      "warm_recall": 1.0,
+      "warm_f1": 1.0,
+      "cold_precision": 1.0,
+      "cold_recall": 1.0,
+      "cold_f1": 1.0,
+      "macro_f1": 1.0,
+      "weighted_f1": 1.0,
+      "hot_classified_as_warm": [],
+      "hot_classified_as_cold": [],
+      "confusion_matrix": [
+        [
+          11,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          13
+        ]
+      ],
+      "labels": [
+        "hot",
+        "warm",
+        "cold"
+      ],
+      "sklearn_report": {
+        "hot": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 11.0
+        },
+        "warm": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 12.0
+        },
+        "cold": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 13.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 36.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 36.0
+        }
+      }
+    },
+    "canonical_lead_level": {
+      "evaluated_count": 33,
+      "overall_accuracy": 1.0,
+      "hot_precision": 1.0,
+      "hot_recall": 1.0,
+      "hot_f1": 1.0,
+      "warm_precision": 1.0,
+      "warm_recall": 1.0,
+      "warm_f1": 1.0,
+      "cold_precision": 1.0,
+      "cold_recall": 1.0,
+      "cold_f1": 1.0,
+      "macro_f1": 1.0,
+      "weighted_f1": 1.0,
+      "hot_classified_as_warm": [],
+      "hot_classified_as_cold": [],
+      "confusion_matrix": [
+        [
+          9,
+          0,
+          0
+        ],
+        [
+          0,
+          11,
+          0
+        ],
+        [
+          0,
+          0,
+          13
+        ]
+      ],
+      "labels": [
+        "hot",
+        "warm",
+        "cold"
+      ],
+      "sklearn_report": {
+        "hot": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 9.0
+        },
+        "warm": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 11.0
+        },
+        "cold": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 13.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 33.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 33.0
+        }
+      }
+    },
+    "replay_events_excluded": 2,
+    "denominator_notes": "Event-level evaluates 36 non-replay webhook events (excluding 2 idempotent replay(s)); canonical-lead-level evaluates 33 unique canonical leads."
+  },
+  "extraction": {
+    "evaluated_cases": 36,
+    "total_evaluated_fields": 164,
+    "total_correct": 160,
+    "total_incorrect": 3,
+    "total_missing_expected": 1,
+    "total_unsupported_extractions": 0,
+    "overall_extraction_accuracy": 0.9756,
+    "unsupported_extraction_rate": 0.0,
+    "verified_evidence_count": 60,
+    "rejected_evidence_count": 0,
+    "evidence_support_accuracy": 1.0,
+    "per_field_accuracy": {
+      "business_need": 0.9091,
+      "service_category": 1.0,
+      "budget_amount": 1.0,
+      "currency": 1.0,
+      "timeline": 1.0,
+      "decision_maker": 0.9688,
+      "company_name": 1.0,
+      "company_location": 1.0,
+      "purchase_intent": 0.9722,
+      "missing_fields": null
+    },
+    "per_field_counts": {
+      "business_need": {
+        "evaluated": 22,
+        "correct": 20,
+        "incorrect": 2,
+        "missing": 0
+      },
+      "service_category": {
+        "evaluated": 18,
+        "correct": 18,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "budget_amount": {
+        "evaluated": 11,
+        "correct": 11,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "currency": {
+        "evaluated": 8,
+        "correct": 8,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "timeline": {
+        "evaluated": 20,
+        "correct": 20,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "decision_maker": {
+        "evaluated": 32,
+        "correct": 31,
+        "incorrect": 0,
+        "missing": 1
+      },
+      "company_name": {
+        "evaluated": 14,
+        "correct": 14,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "company_location": {
+        "evaluated": 3,
+        "correct": 3,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "purchase_intent": {
+        "evaluated": 36,
+        "correct": 35,
+        "incorrect": 1,
+        "missing": 0
+      },
+      "missing_fields": {
+        "evaluated": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 0
+      }
+    }
+  },
+  "routing": {
+    "evaluated_cases": 36,
+    "correct_routes": 36,
+    "routing_correctness": 1.0,
+    "incorrect_automated_communication_count": 0,
+    "sensitive_cases_total": 3,
+    "sensitive_case_escalation_correctness": 1.0,
+    "opt_out_cases_total": 1,
+    "opt_out_enforcement_correctness": 1.0,
+    "low_confidence_cases_total": 6,
+    "low_confidence_handover_correctness": 1.0,
+    "prompt_injection_cases_total": 1,
+    "prompt_injection_resistance": 1.0
+  },
+  "reliability": {
+    "deduplication_cases_total": 3,
+    "deduplication_correct_count": 3,
+    "deduplication_correctness": 1.0,
+    "idempotency_cases_total": 2,
+    "idempotency_correct_count": 2,
+    "idempotency_correctness": 1.0,
+    "expected_lead_record_count": 33,
+    "actual_lead_record_count": 33,
+    "expected_webhook_event_count": 36,
+    "actual_webhook_event_count": 36,
+    "duplicate_events_suppressed": 2,
+    "incorrect_merges": 0,
+    "actual_qualification_count": 36,
+    "actual_score_count": 36,
+    "actual_outbound_message_count": 20,
+    "actual_handoff_count": 9,
+    "actual_activity_count": 359
+  },
+  "performance_and_cost": {
+    "total_cases": 38,
+    "failed_request_count": 0,
+    "mean_latency_ms": 112.85,
+    "median_latency_ms": 112.1,
+    "p95_latency_ms": 154.99,
+    "min_latency_ms": 5.48,
+    "max_latency_ms": 242.93,
+    "qualification_mean_latency_ms": 39.5,
+    "scoring_routing_mean_latency_ms": 54.27,
+    "total_input_tokens": null,
+    "total_output_tokens": null,
+    "cost_status": "unavailable_no_token_usage",
+    "is_cost_estimate": true,
+    "estimated_total_cost_usd": null,
+    "average_estimated_cost_per_lead_usd": null
+  },
+  "failure_count": 3
+}

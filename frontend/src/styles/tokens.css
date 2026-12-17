@@ -1,0 +1,19 @@
+:root {
+  --background: #F9FBFC;
+  --surface: #FFFFFF;
+  --primary: #514BD9;
+  --primary-hover: #433EC2;
+  --primary-soft: #EEF0FF;
+  --foreground: #1F2937;
+  --secondary-text: #64748B;
+  --border: #E5E7EB;
+  --sidebar: #F4F6F7;
+  --success-bg: #ECFDF5;
+  --success-text: #047857;
+  --warning-bg: #FFFBEB;
+  --warning-text: #B45309;
+  --danger-bg: #FEF2F2;
+  --danger-text: #B91C1C;
+  --info-bg: #EFF6FF;
+  --info-text: #1D4ED8;
+}

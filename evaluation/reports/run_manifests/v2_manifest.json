@@ -1,0 +1,15 @@
+{
+  "run_id": "mock_v2_20261217T153421Z",
+  "dataset_version": "1.0.0",
+  "dataset_hash": "6c6417ecb0e6e8101676e4ee18bb62998377c787e54d537882242895c2378f0f",
+  "prompt_version": "v2",
+  "model_name": "mock-simulated-v2",
+  "rubric_version": "lead_scoring_v1",
+  "evaluation_mode": "mock",
+  "started_at": "2026-12-17T15:34:21.356733Z",
+  "completed_at": "2026-12-17T15:34:26.650873Z",
+  "total_cases": 38,
+  "successful_cases": 38,
+  "failed_cases": 0,
+  "isolated_db_path": "D:\\LeadFlowAI\\evaluation\\reports\\v2\\eval_v2.db"
+}

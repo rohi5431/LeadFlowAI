@@ -1,0 +1,173 @@
+[
+  {
+    "case_id": "L030",
+    "source": "instagram",
+    "category": "noisy_real_world",
+    "prompt_version": "v2",
+    "error_type": "incorrect_field_extraction",
+    "expected_result": "{'business_need': 'AI chatbot with WhatsApp automation'}",
+    "actual_result": "{'business_need': 'AI chatbt'}",
+    "extracted_fields": {
+      "business_requirement": {
+        "business_need": "AI chatbt",
+        "service_category": "Conversational AI",
+        "requirement_summary": "AI chatbt"
+      },
+      "budget": {
+        "budget_amount": "220000",
+        "currency": "INR",
+        "budget_period": null,
+        "budget_status": "known"
+      },
+      "timeline": {
+        "raw_timeline": "is mahine k andar",
+        "normalized_timeline": "within_30_days",
+        "timeline_status": "known"
+      },
+      "decision_maker": "yes",
+      "purchase_intent": "high"
+    },
+    "scoring_signals": {
+      "budget_readiness": {
+        "points": 20,
+        "maximum": 30,
+        "reason": "Budget provided; commercial fit not configured."
+      },
+      "timeline_urgency": {
+        "points": 25,
+        "maximum": 25,
+        "reason": "Immediate or within-30-day timeline stated."
+      },
+      "requirement_clarity": {
+        "points": 20,
+        "maximum": 20,
+        "reason": "Clearly defined business need and service requirement."
+      },
+      "decision_authority": {
+        "points": 15,
+        "maximum": 15,
+        "reason": "Confirmed decision-maker authority."
+      },
+      "purchase_intent": {
+        "points": 10,
+        "maximum": 10,
+        "reason": "High commercial purchase intent observed."
+      }
+    },
+    "proposed_remediation": "Strengthen prompt normalization instructions for informal/Hinglish phrasing."
+  },
+  {
+    "case_id": "L032",
+    "source": "website",
+    "category": "noisy_real_world",
+    "prompt_version": "v2",
+    "error_type": "incorrect_field_extraction",
+    "expected_result": "{'business_need': 'Automate voice and chat triage for shipment tracking and invoice copies'}",
+    "actual_result": "{'business_need': 'automate voice + chat triage and integrate with our ERP database'}",
+    "extracted_fields": {
+      "business_requirement": {
+        "business_need": "automate voice + chat triage and integrate with our ERP database",
+        "service_category": "Support Automation",
+        "requirement_summary": "automate voice + chat triage and integrate with our ERP database"
+      },
+      "budget": {
+        "budget_amount": null,
+        "currency": null,
+        "budget_period": null,
+        "budget_status": "unknown"
+      },
+      "timeline": {
+        "raw_timeline": "next quarter",
+        "normalized_timeline": "three_to_six_months",
+        "timeline_status": "known"
+      },
+      "decision_maker": "no",
+      "purchase_intent": "medium"
+    },
+    "scoring_signals": {
+      "budget_readiness": {
+        "points": 10,
+        "maximum": 30,
+        "reason": "Budget is unknown; conservative default applied."
+      },
+      "timeline_urgency": {
+        "points": 12,
+        "maximum": 25,
+        "reason": "Timeline expected within 3 to 6 months."
+      },
+      "requirement_clarity": {
+        "points": 20,
+        "maximum": 20,
+        "reason": "Clearly defined business need and service requirement."
+      },
+      "decision_authority": {
+        "points": 2,
+        "maximum": 15,
+        "reason": "Explicitly not involved in purchasing decision."
+      },
+      "purchase_intent": {
+        "points": 7,
+        "maximum": 10,
+        "reason": "Medium purchase intent observed."
+      }
+    },
+    "proposed_remediation": "Strengthen prompt normalization instructions for informal/Hinglish phrasing."
+  },
+  {
+    "case_id": "L034",
+    "source": "website",
+    "category": "duplicate_or_replay",
+    "prompt_version": "v2",
+    "error_type": "incorrect_field_extraction",
+    "expected_result": "{'decision_maker': 'yes', 'purchase_intent': 'high'}",
+    "actual_result": "{'decision_maker': 'unknown', 'purchase_intent': 'medium'}",
+    "extracted_fields": {
+      "business_requirement": {
+        "business_need": "AI support chatbot onboarding within 30 days",
+        "service_category": "Conversational AI",
+        "requirement_summary": "AI support chatbot onboarding within 30 days"
+      },
+      "budget": {
+        "budget_amount": "250000",
+        "currency": null,
+        "budget_period": null,
+        "budget_status": "known"
+      },
+      "timeline": {
+        "raw_timeline": "Within 30 days",
+        "normalized_timeline": "within_30_days",
+        "timeline_status": "known"
+      },
+      "decision_maker": "unknown",
+      "purchase_intent": "medium"
+    },
+    "scoring_signals": {
+      "budget_readiness": {
+        "points": 20,
+        "maximum": 30,
+        "reason": "Budget provided; commercial fit not configured."
+      },
+      "timeline_urgency": {
+        "points": 25,
+        "maximum": 25,
+        "reason": "Immediate or within-30-day timeline stated."
+      },
+      "requirement_clarity": {
+        "points": 20,
+        "maximum": 20,
+        "reason": "Clearly defined business need and service requirement."
+      },
+      "decision_authority": {
+        "points": 5,
+        "maximum": 15,
+        "reason": "Decision-making authority is unknown."
+      },
+      "purchase_intent": {
+        "points": 7,
+        "maximum": 10,
+        "reason": "Medium purchase intent observed."
+      }
+    },
+    "proposed_remediation": "Strengthen prompt normalization instructions for informal/Hinglish phrasing."
+  }
+]

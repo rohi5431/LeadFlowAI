@@ -1,0 +1,26 @@
+# Web Framework & ASGI Server
+fastapi==0.120.0
+uvicorn[standard]==0.38.0
+
+# Validation & Configuration
+pydantic==2.14.2
+pydantic-settings==2.16.2
+email-validator==2.1.1
+python-dotenv==1.2.4
+
+# Database & Migrations
+SQLAlchemy==2.0.30
+alembic==1.13.1
+psycopg2-binary==2.9.9
+
+# AI & Reliability
+google-genai==3.11.1
+tenacity==8.3.0
+
+# Evaluation & Reporting
+scikit-learn==1.4.2
+matplotlib==3.11.2
+
+# Testing
+pytest==8.4.2
+httpx==0.27.0
