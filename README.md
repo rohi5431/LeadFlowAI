@@ -252,7 +252,3 @@ npm run build --prefix frontend
 3. **Synchronous SQLite Persistence**: Single-node SQLite is intended for local evaluation and assignment review; production bursts should migrate `DATABASE_URL` to PostgreSQL and introduce async task workers.
 
 ---
-
-## Acknowledgment
-
-Portions of code scaffolding, documentation drafting, test structuring, and iterative debugging across Phases 1–6 were assisted by AI coding tools (**Google Antigravity**), with all architectural decisions, deterministic safety rules, verification runs, and final code edits reviewed and validated directly within this repository.
