@@ -775,7 +775,7 @@ The following screenshots showcase the LeadFlow AI dashboard, CRM, lead qualific
   </tr>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/1aee68e7-b47e-4c17-baf6-0fc265ab86f9" width="100%" alt="Screenshot 13"></td>
-    <td></td>
+    <td><img width="1891" height="1019" alt="image" src="https://github.com/user-attachments/assets/38d2d3b3-4377-46c8-837b-3111f49d3d5c" /></td>
   </tr>
 </table>
 ---
