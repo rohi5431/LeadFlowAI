@@ -16,6 +16,20 @@ The project includes a React/TypeScript SaaS operator dashboard, a webhook simul
 > **Integration and delivery scope:** Real Instagram integration is optional in the assignment. LeadFlow AI demonstrates Instagram and website capture through webhook APIs and the dashboard's **Simulate Incoming Lead** tool. Outbound messages and consultation invitations are persisted in simulation mode; the application does not send real Instagram DMs, emails, WhatsApp messages, or calendar bookings.
 
 ---
+## Live Demo
+
+The LeadFlow AI application is deployed and accessible online.
+
+| Resource | Link |
+|---|---|
+| Live Application | [LeadFlow AI](https://leadflow-frontend-u1tt.onrender.com) |
+| Backend API | [FastAPI Backend](https://leadflow-backend-bvea.onrender.com) |
+| API Documentation | [Swagger UI](https://leadflow-backend-bvea.onrender.com/docs) |
+| Health Check | [Backend Health](https://leadflow-backend-bvea.onrender.com/api/v1/health) |
+| Database Readiness | [Database Status](https://leadflow-backend-bvea.onrender.com/api/v1/ready) |
+
+**Note:** Outbound messages and consultation invitations operate in simulation mode. No real customer communications are sent.
+---
 
 ## Table of contents
 
