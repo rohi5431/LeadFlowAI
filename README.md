@@ -716,23 +716,68 @@ The final verification report records the following project checks:
 These are recorded results from the supplied final verification report, not a guarantee that a fresh environment will produce identical runtime measurements. Re-run the commands above after cloning or changing dependencies.
 
 ---
-
 ## Screenshots
 
-Screenshots from the verified local dashboard are stored in `docs/screenshots/`.
+The following screenshots showcase the LeadFlow AI dashboard, CRM, lead qualification, workflow automation, and evaluation interface.
 
-| Overview dashboard | Leads page |
-|---|---|
-| ![Overview dashboard](docs/screenshots/final/dashboard.png) | ![Leads page](docs/screenshots/final/leads-page.png) |
-
-| Incoming event simulator | Hot lead detail |
-|---|---|
-| ![Simulator modal](docs/screenshots/final/simulator-modal.png) | ![Hot lead detail](docs/screenshots/final/hot-lead-detail.png) |
-
-| Settings page | Additional screenshots |
-|---|---|
-| ![Settings page](docs/screenshots/settings.png) | See `docs/screenshots/` for other available captures. |
-
+<table>
+  <tr>
+    <td align="center"><strong>Screenshot 01</strong></td>
+    <td align="center"><strong>Screenshot 02</strong></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/8ff1815f-6b6c-4456-86f5-53814cc125bc" width="100%" alt="Screenshot 01"></td>
+    <td><img src="https://github.com/user-attachments/assets/abc0c57f-f67e-4d7c-bcfa-ef68ae7bc7f5" width="100%" alt="Screenshot 02"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Screenshot 03</strong></td>
+    <td align="center"><strong>Screenshot 04</strong></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/dd6044d9-e28b-4165-9878-9fa8f7a23e8e" width="100%" alt="Screenshot 03"></td>
+    <td><img src="https://github.com/user-attachments/assets/eca45c43-a766-4ed5-bbfe-600a46698b77" width="100%" alt="Screenshot 04"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Screenshot 05</strong></td>
+    <td align="center"><strong>Screenshot 06</strong></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/6e06ccdf-134f-452e-843b-7f1afac1b0c3" width="100%" alt="Screenshot 05"></td>
+    <td><img src="https://github.com/user-attachments/assets/312405f8-c1f3-4a02-83ea-8e35923f4533" width="100%" alt="Screenshot 06"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Screenshot 07</strong></td>
+    <td align="center"><strong>Screenshot 08</strong></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/db8d33ca-908c-4589-8733-ff8dffef6150" width="100%" alt="Screenshot 07"></td>
+    <td><img src="https://github.com/user-attachments/assets/09088340-3ede-4e80-83ea-d834bbb40777" width="100%" alt="Screenshot 08"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Screenshot 09</strong></td>
+    <td align="center"><strong>Screenshot 10</strong></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/7c6e015d-ecae-4804-8b7b-fc85b49b2bae" width="100%" alt="Screenshot 09"></td>
+    <td><img src="https://github.com/user-attachments/assets/cf8bdc47-2433-4c0e-af62-02c6754a2962" width="100%" alt="Screenshot 10"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Screenshot 11</strong></td>
+    <td align="center"><strong>Screenshot 12</strong></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/d7efb188-a9d2-43f1-914d-41728119c949" width="100%" alt="Screenshot 11"></td>
+    <td><img src="https://github.com/user-attachments/assets/49b6b2ee-7ec0-4ad2-b8ae-d18abd06dcac" width="100%" alt="Screenshot 12"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Screenshot 13</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/1aee68e7-b47e-4c17-baf6-0fc265ab86f9" width="100%" alt="Screenshot 13"></td>
+    <td></td>
+  </tr>
+</table>
 ---
 
 ## Documentation and assignment deliverables
