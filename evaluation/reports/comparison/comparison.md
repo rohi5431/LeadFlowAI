@@ -3,8 +3,8 @@
 > **Execution Mode Notice (`MOCK`)**: These metrics come from deterministic simulated pipeline execution (`MockEvaluationProvider`), not live Gemini API calls.
 
 - **Dataset Version**: `1.0.0` (`6c6417ecb0e6...`)
-- **V1 Run ID**: `mock_v1_20261217T153414Z` (model: `mock-simulated-v1`)
-- **V2 Run ID**: `mock_v2_20261217T153421Z` (model: `mock-simulated-v2`)
+- **V1 Run ID**: `mock_v1_20261218T084036Z` (model: `mock-simulated-v1`)
+- **V2 Run ID**: `mock_v2_20261218T084041Z` (model: `mock-simulated-v2`)
 
 ## Comparison Table
 
@@ -22,7 +22,7 @@
 | Extraction accuracy | 89.63% | 97.56% |
 | Routing correctness | 91.67% | 100.00% |
 | Evidence accuracy | 100.00% | 100.00% |
-| Average latency (ms) | 126.07 | 112.85 |
+| Average latency (ms) | 83.14 | 76.61 |
 | Average cost per lead | Unavailable (unavailable_no_token_usage) | Unavailable (unavailable_no_token_usage) |
 
 ## Recommendation

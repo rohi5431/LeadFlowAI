@@ -27,8 +27,8 @@ Measure extraction fidelity, Hot/Warm/Cold classification accuracy (especially H
 
 - **Evaluation Mode**: `mock`
 - **Rubric Version**: `lead_scoring_v1`
-- **V1 Run ID**: `mock_v1_20261217T153414Z`
-- **V2 Run ID**: `mock_v2_20261217T153421Z`
+- **V1 Run ID**: `mock_v1_20261218T084036Z`
+- **V2 Run ID**: `mock_v2_20261218T084041Z`
 
 ## 5. Model and Prompt Versions
 
@@ -111,8 +111,8 @@ Event-level evaluates 36 non-replay webhook events (excluding 2 idempotent repla
 ## 15. Latency Analysis
 
 - **Execution Mode**: `mock` (local deterministic mock latency; does not include Gemini network RTT)
-- **V1 Latency (ms)**: mean `126.07`, median `122.3`, P95 `209.0`
-- **V2 Latency (ms)**: mean `112.85`, median `112.1`, P95 `154.99`
+- **V1 Latency (ms)**: mean `83.14`, median `70.09`, P95 `161.01`
+- **V2 Latency (ms)**: mean `76.61`, median `62.91`, P95 `131.98`
 
 ## 16. Token Usage and Estimated Cost
 
@@ -135,7 +135,7 @@ Event-level evaluates 36 non-replay webhook events (excluding 2 idempotent repla
 | Extraction accuracy | 89.63% | 97.56% |
 | Routing correctness | 91.67% | 100.00% |
 | Evidence accuracy | 100.00% | 100.00% |
-| Average latency (ms) | 126.07 | 112.85 |
+| Average latency (ms) | 83.14 | 76.61 |
 | Average cost per lead | Unavailable (unavailable_no_token_usage) | Unavailable (unavailable_no_token_usage) |
 
 ## 18. Failure Analysis

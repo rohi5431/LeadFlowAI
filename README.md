@@ -13,7 +13,7 @@
 | **Phase 3: AI Qualification Agent** | Complete | `google-genai` (`client.interactions.create`), Pydantic JSON schema validation, verbatim evidence verification, repair pass, `v1`/`v2` prompt packs, guardrails |
 | **Phase 4: Deterministic Scoring & Routing** | Complete | `lead_scoring_v1` (0–100), separated confidence assessment, strict override precedence, simulated templates, action idempotency, rate limits, `HumanHandoff` queue |
 | **Phase 5: Evaluation & Prompt Comparison** | Complete | Validated 38-case dataset (`33` canonical leads + `5` duplicate/replay), full `MOCK` V1 vs V2 comparison, confusion matrices, failure analysis + **8-case `LIVE` Gemini (`gemini-3.5-flash-lite`) verification** |
-| **Phase 6: SaaS Dashboard & Final Polish** | Complete | Separated classification/scoring confidence, dual event/canonical denominators, React/TypeScript SaaS UI, Mini PRD, Reflection, Demo Script |
+| **Phase 6 & Auto-Workflow** | Complete | Automatic post-capture `Capture → Qualify → Score → Route → Act` orchestration (`LeadWorkflowOrchestrator`), workflow status/retry APIs, live frontend polling, React/TypeScript SaaS UI, Mini PRD, Reflection, Demo Script |
 
 ---
 
@@ -180,11 +180,12 @@ LLM_PROVIDER=gemini
 LLM_MODEL=gemini-3.5-flash-lite
 LLM_API_KEY=
 LLM_TIMEOUT_SECONDS=60
-QUALIFICATION_PROMPT_VERSION=v1
+QUALIFICATION_PROMPT_VERSION=v2
 SCORING_RUBRIC_VERSION=lead_scoring_v1
 SCORING_CONFIDENCE_THRESHOLD=0.70
 MAX_AUTOMATED_MESSAGES_PER_LEAD=3
 SIMULATION_MODE=true
+AUTO_PROCESS_WEBHOOKS=true
 CORS_ORIGINS=http://localhost:5173,http://127.0.0.1:5173
 ```
 
@@ -209,7 +210,7 @@ npm run dev --prefix frontend
 ### Run Backend Tests, Linting & Evaluation
 
 ```bash
-# Complete isolated backend test suite (76 tests)
+# Complete isolated backend test suite (81 tests)
 python -m pytest -v
 
 # Linter check

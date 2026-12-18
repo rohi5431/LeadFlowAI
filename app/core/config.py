@@ -49,7 +49,7 @@ class Settings(BaseSettings):
     LLM_API_KEY: SecretStr | None = Field(default=None)
     LLM_TIMEOUT_SECONDS: float = Field(default=30.0, gt=0.0, le=120.0)
     LLM_MAX_RETRIES: int = Field(default=2, ge=0, le=5)
-    QUALIFICATION_PROMPT_VERSION: str = Field(default="v1", min_length=1)
+    QUALIFICATION_PROMPT_VERSION: str = Field(default="v2", min_length=1)
     LLM_INPUT_COST_PER_1M_TOKENS: float | None = Field(default=None, ge=0.0)
     LLM_OUTPUT_COST_PER_1M_TOKENS: float | None = Field(default=None, ge=0.0)
 

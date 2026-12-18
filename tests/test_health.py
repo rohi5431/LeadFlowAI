@@ -107,6 +107,7 @@ def test_environment_configuration_defaults_and_validation(tmp_path: Path) -> No
     default_settings = Settings(_env_file=None)
     assert default_settings.APP_NAME == "LeadFlow AI"
     assert default_settings.API_V1_PREFIX == "/api/v1"
+    assert default_settings.QUALIFICATION_PROMPT_VERSION == "v2"
     assert default_settings.LLM_API_KEY is None
     assert default_settings.is_sqlite is True
 

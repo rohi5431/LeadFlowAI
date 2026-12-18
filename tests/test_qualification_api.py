@@ -112,7 +112,7 @@ def test_qualification_persistence_history_and_detail_endpoints(
     items = history_resp.json()["items"]
     assert [item["id"] for item in items] == [q1_id, q2_id]
     assert items[0]["model_name"] == "gemini-2.5-flash-test"
-    assert items[0]["prompt_version"] == "v1"
+    assert items[0]["prompt_version"] == "v2"
 
     detail_resp = client.get(f"/api/v1/qualifications/{q1_id}")
     assert detail_resp.status_code == 200
